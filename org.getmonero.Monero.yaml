@@ -42,8 +42,8 @@ modules:
             - -DARCH=default
     sources:
       - type: archive
-        url: https://downloads.getmonero.org/gui/monero-gui-source-v0.18.5.4.tar.bz2
-        sha256: 4ae93a69c26a540fb4ff1f26d4d5e477f5167509310db91c1e49773f46de949e
+        url: https://downloads.getmonero.org/gui/monero-gui-source-v0.18.5.5.tar.bz2
+        sha256: f03136a4aefe18c386d097da6a9e4be558e600a081f6d788a8f9aa30422f489a
         x-checker-data:
           type: json
           url: https://api.github.com/repos/monero-project/monero-gui/releases/latest
