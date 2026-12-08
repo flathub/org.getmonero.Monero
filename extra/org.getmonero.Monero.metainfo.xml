@@ -58,6 +58,19 @@
     <url type="vcs-browser">https://github.com/monero-project/monero-gui</url>
 
     <releases>
+        <release version="0.18.5.5" date="2026-12-07">
+            <description>
+                <ul>
+                    <li>Fix signed transactions being reported as failed when only the key image import failed (#4805)</li>
+                    <li>Distinguish spend proofs from payment proofs (#4763)</li>
+                    <li>Fix potential hangs when scanning QR codes from the screen (#4760)</li>
+                    <li>Verify the printable seed template before opening it (#4752)</li>
+                    <li>Reject extra arguments in Monero links on Windows (#4801)</li>
+                    <li>Minor bug fixes</li>
+                </ul>
+            </description>
+        </release>
+
         <release version="0.18.5.4" date="2026-10-17">
             <description>
                 <ul>
