@@ -42,7 +42,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/monero-project/monero-gui.git
-        commit: 05ffe886ea6169150e049ea3099dacdd9d3f1173
+        commit: 22d82174cb4ed0ae5bda53a9e13b8cef2f7a66a8
       - type: file
         path: extra/org.getmonero.Monero.desktop
       - type: file
