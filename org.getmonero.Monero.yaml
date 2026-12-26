@@ -128,8 +128,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/SChernykh/p2pool
-        tag: v4.18.1
-        commit: abc833598f80d7a0345b6020ced90f19957d7a7c
+        tag: v4.19
+        commit: feae4f6fbb845f1ca7461ea0c1ee5c139dec48ec
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
